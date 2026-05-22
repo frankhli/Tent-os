@@ -1,0 +1,1143 @@
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] 复用已有 Stream TENT_OS (msgs=295732, consumers=15)
+[2026-05-05 10:12:47] [WARNING ] [tent-os     ] [-               ] sqlite-vec vec0虚拟表创建失败，向量检索将不可用
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] Embedding provider: tfidf (semantic=True)
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] 执行者: Local (本地模式)
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] Playwright 未安装，BrowserExecutor 不可用
+[2026-05-05 10:12:47] [WARNING ] [tent-os     ] [-               ] sqlite-vec vec0虚拟表创建失败，向量检索将不可用
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] SkillRouter 加载 47 个 skills，索引 1377 个关键词
+[2026-05-05 10:12:47] [INFO    ] [tent-os     ] [-               ] [SkillRouter] TF-IDF 向量预计算完成: 47 个 skills
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] LLM: kimi_coding/kimi-k2.6
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Procedural Memory embedding: tfidf
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_ppt
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_ppt
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_document
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_document
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_contract
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_contract
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_excel
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_excel
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_word
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_word
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [TOOL] 注册自定义工具: render_webpage
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] 自定义工具注册完成: render_webpage
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] SOUL 已加载: formality=0.60, humor=0.30, verbosity=0.50, proactivity=0.70, empathy=0.60, directness=0.70, creativity=0.50, precision=0.70
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] SOUL 人格系统已加载: SoulDimensions(formality=0.6, humor=0.3, verbosity=0.5, proactivity=0.7, empathy=0.6, directness=0.7, creativity=0.5, precision=0.7)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] WorkingMemory 已激活（7±2 chunk 容量）
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Tent OS 2.0 大脑核心已初始化: mode=standard
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [OPA] 加载 3 个策略包, 9 条规则
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] OPA Policy Engine 已初始化
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Claude Code 融合模块初始化完成
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [GOV] Session Scheduler 初始化完成: max_concurrent=8
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 加载 9 条策略规则
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Heartbeat 解析完成: 5 个任务
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 已注册 1 个执行者 (builtin: mock, physical: 0, plugins: 0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 加载外部插件: http_api v1.0.0
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 共加载 1 个插件执行者: ['http_api']
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 注册插件执行者: http_api
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] DreamingEngine 已启动
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Tent OS 已就绪
+INFO:     Started server process [67223]
+INFO:     Waiting for application startup.
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Dreaming 引擎启动，计划: 0 2 * * *, 深度: 3
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Tent OS API Server 启动于 http://0.0.0.0:8002
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - POST /api/v1/tasks       提交任务
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - GET  /api/v1/tasks/{id}  查询状态
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - GET  /api/v1/health      健康检查
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - GET  /api/v1/channels    渠道列表
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - POST /api/v1/channels/{name}/webhook  渠道 Webhook
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - GET  /api/v1/logs/stream 日志实时流（SSE）
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - GET  /ui/                Control UI
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ]   - WS   /ws                 WebSocket
+INFO:     Started server process [67223]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: memory-inject (delivered=111, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-request (delivered=218, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: scheduler-submit (delivered=1, pending=0)
+INFO:     Uvicorn running on http://0.0.0.0:8003 (Press CTRL+C to quit)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: memory-ingest (delivered=102, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-resume (delivered=111, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: scheduler-physical (delivered=2, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 Stream TENT_OS (msgs=295732, consumers=15)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] LLM 初始化成功: kimi_coding/kimi-k2.6
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Vision LLM: openai_compatible/kimi-k2-6
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Vision LLM 初始化成功: openai_compatible/kimi-k2-6
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] SceneEngine 初始化成功: 2 个场景
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] SkillRouter 加载 47 个 skills，索引 1377 个关键词
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [SkillRouter] TF-IDF 向量预计算完成: 47 个 skills
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] API Server 已连接消息总线，渠道: ['webhook']，skills: 47
+INFO:     Application startup complete.
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 神经可塑性引擎已启动
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: emergency-stop (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-approval (delivered=2, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-wake (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: emergency-stop-zone (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-scene-enter (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: emergency-reset (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] Kill Switch 已启动，监听 emergency.stop / emergency.stop.zone / emergency.reset
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [CRON] 调度器启动
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-scene-left (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: governance-scene-action (delivered=0, pending=0)
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [JSONL] 日志系统启动: tent_logs
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [BRAIN] 背景认知循环已启动
+[2026-05-05 10:12:48] [INFO    ] [tent-os     ] [-               ] [BRAIN] 背景认知循环启动（事件驱动）
+INFO:     127.0.0.1:64537 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:64540 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:12:51] [INFO    ] [tent-os     ] [-               ] [GOV] LLM预热完成
+INFO:     127.0.0.1:64542 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64548 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64548 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64548 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64548 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:13:18] [INFO    ] [tent-os     ] [-               ] [SceneEngine] 已就绪，等待位置更新
+INFO:     127.0.0.1:64548 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64553 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64555 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64555 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64555 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64555 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] Heartbeat 启动，间隔 1800 秒
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] 复用已有 consumer: heartbeat-intention (delivered=0, pending=0)
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] Heartbeat 发现 1 个待处理事项
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ]   → 发布任务: 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 任务接收 [heartbeat_1_每小时健康检查 (cron: 0 * *]: [Heartbeat] 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 处理开始 [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:48] [INFO    ] [tent-os     ] [-               ] [ToolPool] 组装完成 [heartbeat_1_每小时健康检查 (cron: 0 * *]: 21 个工具
+INFO:     127.0.0.1:64555 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_1_每小时健康检查 (cron: 0 * *] args={'command': 'uptime'}
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_1_每小时健康检查 (cron: 0 * *] args={'command': 'df -h /'}
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_1_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_1_每小时健康检查 (cron: 0 * *] args={'command': 'free -h'}
+[2026-05-05 10:13:54] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_1_每小时健康检查 (cron: 0 * *]
+INFO:     127.0.0.1:64570 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64568 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64584 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64584 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64584 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64584 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:14:28] [ERROR   ] [tent-os     ] [-               ] [GOV] Heartbeat 处理失败 [heartbeat_1_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+[2026-05-05 10:14:28] [ERROR   ] [tent-os     ] [-               ] [SCHED] Session task 执行失败 [heartbeat_1_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+INFO:     127.0.0.1:64584 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64584 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64591 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64597 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64597 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64597 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64597 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+[2026-05-05 10:14:48] [INFO    ] [tent-os     ] [-               ] [VisualObservation] 启动，间隔 600 秒
+[2026-05-05 10:14:48] [INFO    ] [tent-os     ] [-               ] [VisualObservation] 发现 6 个新异常
+[2026-05-05 10:14:48] [INFO    ] [tent-os     ] [-               ] [VisualObservation] 告警已发布: 6 个异常
+INFO:     127.0.0.1:64597 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64603 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64605 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64605 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64605 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64605 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64605 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64649 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64659 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64684 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64686 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64686 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64686 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64686 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64686 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64688 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64698 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64702 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64702 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64702 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64702 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64702 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64704 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64706 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64709 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64709 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64709 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64709 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64709 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64713 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64716 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64728 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64726 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64730 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64732 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64732 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64732 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64732 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64732 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64734 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64744 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64744 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64744 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64744 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64744 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64751 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64753 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64753 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64753 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64753 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64753 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64757 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64761 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64767 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64769 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64771 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64771 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64771 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64771 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64771 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64773 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64779 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64779 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64779 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64779 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64779 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/session/ws_1777946710613_rwekvy/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/ HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:64783 - "GET /ui/assets/index-DcK13uOB-1777946234693.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64793 - "GET /ui/assets/index-Cb6j3Dbe-1777946234693.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64793 - "GET /tent-icon.svg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64793 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64783 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64797 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:64802 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64804 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+[2026-05-05 10:25:17] [WARNING ] [tent-os     ] [-               ] 读取会话上下文失败: '会话不存在或已过期: ws_1777947917744_cqyt9x'
+INFO:     127.0.0.1:64804 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+[2026-05-05 10:25:17] [INFO    ] [tent-os     ] [-               ] [GOV] 处理聊天消息 [ws_1777947917744_cqyt9x]: 能看见地图吗
+[2026-05-05 10:25:17] [INFO    ] [tent-os     ] [-               ] [GOV] 创建新会话 [ws_1777947917744_cqyt9x]
+[2026-05-05 10:25:17] [INFO    ] [tent-os     ] [-               ] [GOV] 追加用户消息 [ws_1777947917744_cqyt9x]
+[2026-05-05 10:25:17] [INFO    ] [tent-os     ] [-               ] [GOV] 发送 memory.inject [ws_1777947917744_cqyt9x]
+[2026-05-05 10:25:17] [INFO    ] [tent-os     ] [-               ] [EMOTION] 用户 ws_1777947917744_cqyt9x AI情绪变化: thinking (来源: task:user_message_received)
+[2026-05-05 10:25:17] [WARNING ] [tent-os     ] [-               ] sqlite-vec vec0虚拟表创建失败，向量检索将不可用
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [MEM] 记忆注入完成 [ws_1777947917744_cqyt9x]: 1963 chars
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [GOV] 安全评估跳过 [ws_1777947917744_cqyt9x]: None
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [ToolPool] 组装完成 [ws_1777947917744_cqyt9x]: 21 个工具
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [GOV] 激活 Skills: ['excalidraw-diagram', 'find-skills'] [ws_1777947917744_cqyt9x]
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] 话题切换: None → 能看见地图吗
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [GOV] 直觉层路由 → Tool Loop (chat) [ws_1777947917744_cqyt9x]: 能看见地图吗
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [PROMISE] 记录承诺 [ws_1777947917744_cqyt9x]: 对话处理
+[2026-05-05 10:25:19] [INFO    ] [tent-os     ] [-               ] [GOV] Tool Loop 迭代 1/10 [ws_1777947917744_cqyt9x] silent=False elapsed=0.0s
+INFO:     127.0.0.1:64804 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64804 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64804 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64804 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64808 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+[2026-05-05 10:25:27] [INFO    ] [tent-os     ] [-               ] [GOV] LLM 流式回复完成 [ws_1777947917744_cqyt9x]: len=145, content='我通过视觉系统可以感知你分享的画面。如果你：\n\n- 开启了摄像头，并将地图画面摄入镜头\n- 上传了地图截图或图片\n- 分享了包含地图的屏幕画面\n\n我可以识别和分析其中的地理信息、路线、标注等内容。\n\n请问你是否有具体的地图需要我查看？如果有，请直接上传图片或描述画面内容，我会尽力协助分析。'
+[2026-05-05 10:25:27] [INFO    ] [tent-os     ] [-               ] [VALIDATOR] 自验证跳过 [ws_1777947917744_cqyt9x]: tool_error=False, iterations=1
+[2026-05-05 10:25:27] [INFO    ] [tent-os     ] [-               ] [PROMISE] 承诺完成 [ws_1777947917744_cqyt9x]: 8.1s, 0 个动作
+[2026-05-05 10:25:27] [INFO    ] [tent-os     ] [-               ] [EMOTION] 用户 ws_1777947917744_cqyt9x AI情绪变化: proud (来源: task:task_passed)
+[2026-05-05 10:25:27] [INFO    ] [tent-os     ] [-               ] [GOV] 记忆摄入完成 [ws_1777947917744_cqyt9x]: 2 条消息
+INFO:     127.0.0.1:64808 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64808 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64808 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64808 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64817 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64823 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64823 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64823 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64823 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64823 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64892 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64893 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64893 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64893 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64893 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64893 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64896 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64896 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64896 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64896 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64896 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64901 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64904 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64905 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64905 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64905 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64905 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64905 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64907 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64907 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64907 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64907 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64907 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64909 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64909 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64909 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64921 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64923 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64919 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64923 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64936 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64938 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "GET /ui/api/session/ws_1777947917744_cqyt9x/context HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64938 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64936 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64945 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64947 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64948 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64938 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64950 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:64938 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64948 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64948 - "GET /ui/api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64938 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64955 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64956 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64958 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+[2026-05-05 10:28:29] [INFO    ] [tent-os     ] [-               ] [Scene] 用户 frank 进入户外/未知区域
+INFO:     127.0.0.1:64958 - "POST /ui/api/location/footprint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64958 - "POST /ui/api/location/footprint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64958 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64956 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64955 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64938 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64948 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64958 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64956 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64962 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64962 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64956 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64968 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64969 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64971 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64973 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64975 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64976 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64968 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64969 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64969 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64968 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64982 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64985 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64986 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64990 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64991 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64992 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64982 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64985 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64985 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64982 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64982 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64985 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65000 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65000 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64985 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64982 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65007 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65008 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65000 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65000 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65008 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65015 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65016 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65019 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65021 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65023 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65024 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65015 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65016 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65016 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65015 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65033 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65035 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65036 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65038 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65041 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65042 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65033 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65035 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65035 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65033 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65033 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65035 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65045 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65047 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65047 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65045 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65035 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65033 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65047 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65052 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65053 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65045 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65045 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65053 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65059 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65062 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65064 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65065 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65068 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65069 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65059 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65062 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65062 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65059 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65072 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65076 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65078 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65079 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65081 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65072 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65072 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65072 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65090 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65090 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65072 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65094 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65095 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65090 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65090 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65098 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65099 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65102 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65104 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65106 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65107 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65098 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65099 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65099 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65098 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65112 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65116 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65118 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65120 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65121 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65112 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65112 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65112 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65125 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65126 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65126 - "POST /ui/api/location/footprint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65126 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65125 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65112 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65126 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65125 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65125 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65137 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65139 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65141 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65142 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65144 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65146 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65137 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65139 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65139 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65137 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65151 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65153 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65157 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65158 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65151 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65151 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65151 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65151 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65165 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65166 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65176 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65187 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65189 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65191 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65193 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65195 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65196 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65187 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65189 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65189 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65187 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65187 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65189 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65199 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65201 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65201 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65199 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65189 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65187 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65201 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65199 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65203 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65205 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65205 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65203 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65213 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65215 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65216 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65219 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65220 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65213 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65215 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65222 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65273 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65280 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65283 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "POST /ui/api/location/footprint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /ui/api/location/footprint?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /ui/api/location/geofences HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/location/memories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "POST /ui/api/location/footprint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65279 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65294 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65294 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65294 - "GET /ui/api/scenes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/scenes/current HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65297 - "GET /ui/api/devices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65297 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65294 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65297 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65299 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65302 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65303 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65295 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65303 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65306 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65308 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65309 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65312 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65306 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65308 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65314 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65315 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65315 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65314 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65323 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65325 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65326 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65328 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65323 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65325 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65331 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65332 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65332 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65331 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65338 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65340 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65343 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65345 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65338 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65338 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65351 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65353 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65355 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65357 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65359 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65351 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65353 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65360 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65360 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65353 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65364 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65367 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65369 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65371 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65373 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65374 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65364 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65367 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65367 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65364 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65379 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65381 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65382 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65385 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65387 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65388 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65379 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65381 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65381 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65379 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65390 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65393 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65395 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65397 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65399 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65400 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65390 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65393 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65393 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65390 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65402 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65405 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65407 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65408 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65410 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65412 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65402 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65405 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65405 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65402 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65420 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65422 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65424 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65426 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65428 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65429 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65420 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65422 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65422 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65420 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65431 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65434 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65435 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65437 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65439 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65441 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65431 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65434 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65434 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65431 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65444 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65445 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65448 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65450 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65452 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65453 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65444 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65445 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65445 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65444 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65456 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65457 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65459 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65463 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65464 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65465 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65456 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65457 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65457 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65456 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65470 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65472 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65473 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65476 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65477 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65470 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65470 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65482 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65485 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65487 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65489 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65491 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65492 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65482 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65485 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65485 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65482 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65497 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65498 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65500 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65501 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65504 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65505 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65497 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65498 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:65507 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65509 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65511 - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:65514 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65515 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65518 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65520 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65521 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65523 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65514 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65515 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65515 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65514 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65525 - "GET /ui/api/physical/executors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65528 - "GET /ui/api/physical/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65530 - "GET /ui/api/physical/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65531 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65533 - "GET /ui/api/vision/summary?hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65535 - "GET /ui/api/vision/patterns?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65525 - "GET /ui/api/vision/anomalies?window_hours=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65528 - "GET /ui/api/vision/objects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65528 - "GET /ui/api/approvals/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65525 - "GET /ui/api/six-axis HTTP/1.1" 200 OK
+INFO:     connection closed
+[2026-05-05 10:50:55] [INFO    ] [tent-os     ] [-               ] Deep 阶段开始
+[2026-05-05 10:50:55] [ERROR   ] [tent-os     ] [-               ] Deep 阶段错误: tuple indices must be integers or slices, not str
+[2026-05-05 10:51:55] [INFO    ] [tent-os     ] [-               ] Heartbeat 发现 1 个待处理事项
+[2026-05-05 10:51:55] [INFO    ] [tent-os     ] [-               ]   → 发布任务: 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 10:51:55] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 任务接收 [heartbeat_2_每小时健康检查 (cron: 0 * *]: [Heartbeat] 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 10:51:55] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 处理开始 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:51:55] [INFO    ] [tent-os     ] [-               ] [ToolPool] 组装完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]: 21 个工具
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_2_每小时健康检查 (cron: 0 * *] args={'command': 'df -h /'}
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_2_每小时健康检查 (cron: 0 * *] args={'command': 'free -h'}
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_2_每小时健康检查 (cron: 0 * *] args={'command': 'uptime'}
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_2_每小时健康检查 (cron: 0 * *] args={'command': 'ps aux | head -5'}
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_2_每小时健康检查 (cron: 0 * *] args={'command': 'whoami && pwd'}
+[2026-05-05 10:52:01] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_2_每小时健康检查 (cron: 0 * *]
+[2026-05-05 10:52:18] [ERROR   ] [tent-os     ] [-               ] [GOV] Heartbeat 处理失败 [heartbeat_2_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+[2026-05-05 10:52:18] [ERROR   ] [tent-os     ] [-               ] [SCHED] Session task 执行失败 [heartbeat_2_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+[2026-05-05 11:00:55] [INFO    ] [tent-os     ] [-               ] [CRON] 触发任务: 每小时健康检查 (0 * * * *)
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ] Deep 阶段开始
+[2026-05-05 11:21:55] [ERROR   ] [tent-os     ] [-               ] Deep 阶段错误: tuple indices must be integers or slices, not str
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ] Heartbeat 发现 1 个待处理事项
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ]   → 发布任务: 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 任务接收 [heartbeat_3_每小时健康检查 (cron: 0 * *]: [Heartbeat] 每小时健康检查 (cron: 0 * * * *)
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 处理开始 [heartbeat_3_每小时健康检查 (cron: 0 * *]
+[2026-05-05 11:21:55] [INFO    ] [tent-os     ] [-               ] [ToolPool] 组装完成 [heartbeat_3_每小时健康检查 (cron: 0 * *]: 21 个工具
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_3_每小时健康检查 (cron: 0 * *]
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_3_每小时健康检查 (cron: 0 * *] args={'command': 'uptime && echo "---" && df -h / && echo "---" && free -h'}
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_3_每小时健康检查 (cron: 0 * *]
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [GOV] Heartbeat 执行工具 shell [heartbeat_3_每小时健康检查 (cron: 0 * *]
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [TOOL] 执行 shell [heartbeat_3_每小时健康检查 (cron: 0 * *] args={'command': 'ps aux | grep -E "(python|node|tent)" | grep -v grep | head -20'}
+[2026-05-05 11:22:00] [INFO    ] [tent-os     ] [-               ] [TOOL] shell 完成 [heartbeat_3_每小时健康检查 (cron: 0 * *]
+[2026-05-05 11:22:21] [ERROR   ] [tent-os     ] [-               ] [GOV] Heartbeat 处理失败 [heartbeat_3_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+[2026-05-05 11:22:21] [ERROR   ] [tent-os     ] [-               ] [SCHED] Session task 执行失败 [heartbeat_3_每小时健康检查 (cron: 0 * *]: nats: no response from stream
+[2026-05-05 11:22:55] [INFO    ] [tent-os     ] [-               ] [VisualObservation] 发现 3 个新异常
+[2026-05-05 11:22:55] [INFO    ] [tent-os     ] [-               ] [VisualObservation] 告警已发布: 3 个异常
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+[2026-05-05 11:36:13] [INFO    ] [tent-os     ] [-               ] API Server 已断开消息总线
+INFO:     Application shutdown complete.
+INFO:     Finished server process [67223]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [67223]

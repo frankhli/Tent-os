@@ -1,0 +1,177 @@
+nats_url: nats://localhost:4222
+redis_url: redis://localhost:6379
+use_redis: true  # 使用 Redis 持久化会话历史
+
+memory:
+  storage_path: ./tent_memory
+
+scheduler:
+  db_path: ./tent_scheduler.db
+  heartbeat_path: ./HEARTBEAT.md
+
+governance:
+  approval_threshold: 0.5  # 风险等级超过此值触发人工审批
+  auto_approve: true       # 自动批准所有approval请求（自动化/测试场景用）
+  enable_evaluator: true
+  enable_procedural_memory: true  # 程序记忆：从经验中学习
+  cognitive_budget_seconds: 3600  # Tool Loop 总时间预算（秒）
+  context_max_tokens: 8000        # 上下文窗口最大 tokens
+  max_tool_loop_messages: 20      # Tool Loop 保留的最大消息数
+  compaction_trigger_messages: 20  # Compaction 触发的消息数阈值
+
+llm:
+  provider: kimi_coding
+  api_key: sk-kimi-qoFIKrnCfYDkZrfBhhNpxFl5P9N2hvW9frp2K2aEcAhqlnaL8pQFCy4crJ4Rb7nu
+  # openai_api_key: ${OPENAI_API_KEY}  # 未配置 OpenAI key，Embedding 自动回退 TF-IDF（零成本）
+  model: kimi-k2.6
+  base_url: https://api.kimi.com/coding/v1
+  user_agent: claude-code/0.1
+  temperature: 0.3
+  max_concurrent: 8  # LLM API 并发限制
+  
+  # 故障转移配置（可选）
+  # fallbacks:
+  #   - provider: openai_compatible
+  #     api_key: ${OPENAI_API_KEY}
+  #     model: gpt-4o-mini
+  #     base_url: https://api.openai.com/v1
+
+# 视觉专用 LLM（支持多模态图片分析）
+# 使用 Moonshot OpenAI 兼容 API，模型 kimi-k2-6 支持图片理解
+vision_llm:
+  provider: openai_compatible
+  api_key: sk-kimi-qoFIKrnCfYDkZrfBhhNpxFl5P9N2hvW9frp2K2aEcAhqlnaL8pQFCy4crJ4Rb7nu
+  model: kimi-k2-6
+  base_url: https://api.moonshot.cn/v1
+  temperature: 0.3
+
+# 工具权限配置（OpenClaw 风格）
+tools:
+  profile: full           # full | coding | messaging | minimal
+  # allow: ["shell", "file_read", "web_search"]
+  # deny: ["file_write"]
+  max_result_chars: 4000  # 工具结果截断阈值
+
+# 流式输出配置
+stream:
+  block_streaming: true   # 段落边界切割（true）/ 固定 chunk（false）
+  min_chunk_chars: 40     # 最小 block 大小
+  max_chunk_chars: 300    # 最大 block 大小
+  coalesce_ms: 80         # 短行合并等待时间
+
+# Workspace 安全模式
+# mode: unrestricted（全部权限）| workspace（限制在指定目录）| readonly（只读）
+workspace:
+  mode: unrestricted
+  # path: /Users/frank/Desktop/tent_os_workspace  # workspace/readonly 模式下必填
+
+# 本地执行者安全配置
+# mode: local（直接操作用户电脑，默认）| sandbox（强制沙箱）| auto（自动检测）
+local_executor:
+  mode: local
+  auto_approve: true    # 自动批准危险操作（覆盖文件、rm、mv等）
+  # 命令白名单：未配置时自动按平台选择（Unix: ls/cat/grep... Windows: dir/type/findstr...）
+  # allowed_commands: ["ls", "cat", "echo", "curl", "python3", "git"]
+  # 允许访问的路径：未配置时默认为 [用户home, 系统临时目录]
+  # allowed_paths: ["/home/user", "/tmp"]
+  allow_write: true   # 启用文件写入（unrestricted 模式下覆盖已存在文件会触发确认）
+  timeout_seconds: 30
+  audit_db_path: ./tent_memory/audit.db  # 审计日志路径
+  sandbox:
+    image: alpine:latest
+    network: none      # none（隔离）| bridge（可访问外部网络）
+    allow_write: false
+    max_memory: 256m
+    timeout_seconds: 30
+
+# 超时配置 —— 控制各层级的最大等待时间
+# ⚠️ tool_loop 是核心参数：控制 AI 思考+工具调用的总时长
+# 默认值 3600 秒（1小时），支持长任务后台执行
+timeouts:
+  tool_loop: 3600          # Tool Loop 整体超时（秒）
+  local_executor: 60       # 本地命令执行超时
+  sandbox_executor: 60     # 沙箱命令执行超时
+  scheduler_step: 300      # 向 scheduler 提交步骤后等待结果
+  llm_request: 180         # 单次 LLM API 请求超时
+  speculative: 10          # 推测执行超时
+  security_assessment: 5   # 安全评估超时
+
+# Heartbeat 自主机制
+heartbeat:
+  enabled: true           # FIX: 启用心跳，AI 自己找活干
+  interval: 1800          # 30 分钟
+
+# Brain v2 —— Tent OS 2.0 大脑核心（默认启用标准模式）
+# 标准模式启用：工作记忆 + 人格演化 + 情绪感知
+# 完整模式额外启用：认知图谱 + 推理链（性能开销更大）
+brain_v2:
+  enabled: true
+  mode: standard          # minimal | standard | full
+  default_persona: work   # work | casual | emergency | learning | creative
+
+# 梦境模式 —— 系统空闲时自动整理记忆
+# ⚠️ 默认禁用：与 PlasticityEngine 冲突，同时运行会导致 SQLite 锁竞争
+# PlasticityEngine 已替代 DreamingEngine 成为默认记忆巩固机制
+dreaming:
+  enabled: true
+  schedule: "0 2 * * *"
+  depth: 3
+
+# 物理执行器配置（取消注释以启用）
+# physical_executors:
+#   realman:
+#     enabled: true
+#     mcp_server_url: "http://localhost:8001"
+#   flashex:
+#     enabled: true
+#     api_key: "YOUR_API_KEY"
+#     base_url: "https://open.ishansong.com"
+
+# MCP 插件配置示例（取消注释以启用）
+# plugins:
+#   - module: tent_os.plugins.mcp_client
+#     class: MCPClientPlugin
+#     config:
+#       name: filesystem
+#       transport: stdio
+#       command: python
+#       args: ["-m", "mcp_server_filesystem", "/tmp"]
+
+# 空间认知层：场景配置（取消注释以启用）
+spatial:
+  enabled: true
+  amap_js_key: ""  # 高德地图 JS API Key，申请地址：https://console.amap.com/
+  footprint_interval_seconds: 30
+  observation_interval_seconds: 600
+
+scenes:
+  home:
+    name: "家"
+    type: "home"
+    location: { lat: 39.9042, lng: 116.4074 }
+    geofence_radius: 100
+    devices:
+      - id: "living_room_light"
+        name: "客厅灯"
+        type: "light"
+        protocol: "mqtt"
+        topic: "home/living_room/light"
+    persona: "casual"
+    auto_actions:
+      enter: ["开灯"]
+      leave: ["关灯"]
+  office:
+    name: "办公室"
+    type: "office"
+    location: { lat: 39.92, lng: 116.46 }
+    geofence_radius: 50
+    devices:
+      - id: "door_access"
+        name: "门禁"
+        type: "access_control"
+        protocol: "http"
+        endpoint: "http://office.local/api/door"
+    persona: "work"
+    auto_actions:
+      enter: ["签到"]
+      leave: ["签退"]
